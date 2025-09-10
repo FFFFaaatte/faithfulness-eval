@@ -1,0 +1,26 @@
+features:
+  xsum_test: outputs/xsum_test_features.csv
+  cnn_test: outputs/cnn_test_features.csv
+
+models:
+  logistic_model_dir: outputs/logistic/
+  xgb_model_dir: outputs/xgb/
+
+results:
+  xsum_logistic: outputs/xsum_logistic_test_results.csv
+  xsum_xgb: outputs/xsum_xgb_test_results.csv
+  cnn_logistic: outputs/cnn_logistic_test_results.csv
+  cnn_xgb: outputs/cnn_xgb_test_results.csv
+  cnn_logistic2: outputs/cnn_logistic2_test_results.csv
+  cnn_xgb2: outputs/cnn_xgb2_test_results.csv
+
+calibrators:
+  logistic: outputs/logistic/calibrators.pkl
+  xgb: outputs/xgb/calibrators.pkl
+
+scalers:
+  logistic: outputs/logistic/scaler.pkl
+  xgb: outputs/xgb/scaler.pkl
+
+static:
+  header_image: static/header.jpg
